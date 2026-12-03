@@ -1,4 +1,4 @@
-package co.m16mb.secco.advent2026;
+package si.secco.advent2026;
 
 import java.nio.file.Files;
 import java.nio.file.Paths;
